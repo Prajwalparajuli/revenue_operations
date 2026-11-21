@@ -135,6 +135,8 @@ A formal 3-page business report is generated at the repository root:
 - [x] Power BI reporting suite implementation (`dashboard/revenue_operaions.pbix`)
 - [x] Executive Insights Report compilation (`Revenue_Operations_Business_Insights_Report.pdf`)
 
+___
+
 ### Upcoming Milestone: Machine Learning Phase
 * **Objective:** Build a supervised classification model for **Delivery Risk Prediction** to forecast late delivery risk at the point of order creation/approval.
 * **Business Purpose:** Enable operations to proactively identify high-risk shipments, evaluate carrier routing, or notify customers before delivery SLAs are breached, mitigating delivery delays and protecting customer satisfaction.
